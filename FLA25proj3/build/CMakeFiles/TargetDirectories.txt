@@ -1,0 +1,3 @@
+/Users/yutong/Desktop/FLA25proj3/build/CMakeFiles/turing.dir
+/Users/yutong/Desktop/FLA25proj3/build/CMakeFiles/edit_cache.dir
+/Users/yutong/Desktop/FLA25proj3/build/CMakeFiles/rebuild_cache.dir
